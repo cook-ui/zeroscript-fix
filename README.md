@@ -1,5 +1,6 @@
 # ZeroScript - Free AI Agent for Roblox Studio
-
+# PLEASE READ
+This is a fixed version of ZeroScript.
 ![GitHub stars](https://img.shields.io/github/stars/sebattfg/ZeroScript-Free?style=social)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)
 ![License](https://img.shields.io/badge/license-GPL--3.0-blue)
